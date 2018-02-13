@@ -2,6 +2,8 @@ Welcome to the **DiscordPanel** wiki!
 Here you can find an installation guide and explanations about the specific features.
 > Check the [Installation Guide](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/Installation)
 
+> Check how to use [To-Do Items](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/To-Do-Items)
+
 ### What is is?
 DiscordPanel is a HTML, PHP, CSS, JS, and more designed discord bot software what works
 as a panel.
