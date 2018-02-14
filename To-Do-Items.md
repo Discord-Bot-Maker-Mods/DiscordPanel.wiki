@@ -1,4 +1,4 @@
-##To add an item to To-Do:
+## To add an item to To-Do:
 As long as you've set up the panel right with SQL you should be able to click on the “To Do List” link on the side navbar and the todo list page will open
 Click on “Write Something Here…”
 Then write something on the todo list there
