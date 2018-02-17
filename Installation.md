@@ -2,7 +2,7 @@ This part is long, and kind of hard, so we have written it our word for word on 
 steps:
 1. Upload the files in the “Files” folder to the web directory you want to use
 2. Create a database with a username and password (Can be anything)
-3. Open up the file “disconnect” in the “PHP” folder
+3. Open up the file “dbconnect” in the “PHP” folder
 4. Edit lines “2” to “6” with your database details, and save the file
 5. Upload the .SQL file in the “SQL” folder in the root of this download
 6. Open up the file “Index.php” in your web directory root
