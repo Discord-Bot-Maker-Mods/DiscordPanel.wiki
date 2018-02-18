@@ -1,4 +1,4 @@
-## To add an item to Bugs::
+## To add an item to Bugs:
 As long as you've set up the panel right with SQL you should be able to click on the “Bugs” link on the side navbar and the Bugs page will open
 Click on “Enter bug here...”
 Then write something on the todo list there
