@@ -5,15 +5,17 @@
 2. On all bot files (1-4) edit lines "14" to "22" and replace the all of it with:
 
 #################
-<?php
-if(!empty($_POST['lobby-stop'])) { #Watch if the button is pressed
-    $ssh->exec('killall -9 node'); #Execution in SSH
-}
 
-if(!empty($_POST['lobby-restart'])) { #Watch if the button is pressed
-    $ssh->exec('cd /folder; node bot.js'); #Execution in SSH
-}
-?>
+`<?php`
+`if(!empty($_POST['lobby-stop'])) { #Watch if the button is pressed`
+    `$ssh->exec('killall -9 node'); #Execution in SSH`
+`}`
+
+`if(!empty($_POST['lobby-restart'])) { #Watch if the button is pressed`
+    `$ssh->exec('cd /folder; node bot.js'); #Execution in SSH`
+`}`
+`?>`
+
 #################
 
 3. Change the bot directory back to what you used before (Edit "folder")
@@ -22,12 +24,14 @@ if(!empty($_POST['lobby-restart'])) { #Watch if the button is pressed
 6. Paste this code there:
 
 #################
-                    <li>
-                        <a href="bugs.php">
-                            <i class="fas fa-bug"></i>
-                            <p>Bugs</p>
-                        </a>
-                    </li>
+
+`                    <li>`
+                        `<a href="bugs.php">`
+                            `<i class="fas fa-bug"></i>`
+                            `<p>Bugs</p>`
+                        `</a>`
+                    `</li>`
+
 #################
 
 7. Repeate this for the other bot files.
@@ -36,12 +40,14 @@ if(!empty($_POST['lobby-restart'])) { #Watch if the button is pressed
 10. Paste in this code:
 
 #################
-                    <li>
-                        <a href="bugs.php">
-                            <i class="fas fa-bug"></i>
-                            <p>Bugs</p>
-                        </a>
-                    </li>
+
+`                    <li>`
+                        `<a href="bugs.php">`
+                            `<i class="fas fa-bug"></i>`
+                            `<p>Bugs</p>`
+                        `</a>`
+                    `</li>`
+
 #################
 
 11. Repeate this for both files.
