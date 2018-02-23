@@ -1,3 +1,14 @@
+### Version 1.5:
+This update changed a lot and fixed many known bugs, and also made it much easier for you to make the website work!
+1. Upload all files in "Files" folder to the directory of the website URL you want to use
+2. Navigate to "Template/config.php" and fill out all the details
+3. Go to YOURURL/Install and click "Install" if successful you will get a page saying it has been installed successfully
+4. Remove the whole "Install" file and then you are ready to use the website :)
+
+
+
+
+### Version 1.0-1.4:
 This part is long, and kind of hard, so we have written it our word for word on how to do it in
 steps:
 1. Upload the files in the “Files” folder to the web directory you want to use
