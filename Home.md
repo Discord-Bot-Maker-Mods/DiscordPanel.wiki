@@ -8,6 +8,7 @@ Here you can find an installation guide and explanations about the specific feat
 
 > Check how to install DiscordPanel [V1.0-1.4](https://youtu.be/Rmhb92uZbJA)
 
+> View the [changelog](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/Change-Log#v15)
 
 ### What is it?
 DiscordPanel is an HTML, PHP, CSS, JS, and more designed discord bot software what works as a panel.
