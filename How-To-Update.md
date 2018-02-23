@@ -1,6 +1,13 @@
 ### DiscordPanel:
+## HOW TO UPDATE FROM 1.2/1.3/1.4 to 1.5:
+1. Download the files "bot1.php", "bot2.php", "bot3.php", "bot4.php", "index.php", "php/dbconnect.php"
+2. Remove all files from the website (Nothing should be there!)
+3. Upload a fresh install of 1.5
+4. Open up "Template/config.php" Then open up the files you downloaded above.
+5. Setup the things in config.php and use the files you downloaded from a past version to copy the required details
+6. Then save config.php and all should be working
 
-## HOW TO UPDATE FROM 1.2:
+## HOW TO UPDATE FROM 1.1 to 1.2/1.3/1.4:
 1. Open up these files: "bot1.php", "bot2.php", "bot3.php", "bot4.php", "index.php", and "todolist.php"
 2. On all bot files (1-4) edit lines "14" to "22" and replace the all of it with:
 
