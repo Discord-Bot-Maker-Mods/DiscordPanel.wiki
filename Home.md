@@ -6,7 +6,7 @@ Here you can find an installation guide and explanations about the specific feat
 
 > Check how to use [Bug Area](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/Bug-Area)
 
-> Check how to install DiscordPanel [V1.0-1.4](https://youtu.be/Rmhb92uZbJA)
+> Check how to install DiscordPanel video for [V1.0-1.4](https://youtu.be/Rmhb92uZbJA)
 
 > View the [changelog](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/Change-Log#v15)
 
