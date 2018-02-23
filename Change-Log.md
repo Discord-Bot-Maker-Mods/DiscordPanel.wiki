@@ -1,4 +1,4 @@
-Here you can view the changelog for the different versions of **DiscordPanel*
+Here you can view the changelog for the different versions of **DiscordPanel**
 
 ## v1.5
 In this version, we did the biggest but best changes ever for DiscordPanel. They are:
