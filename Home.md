@@ -4,6 +4,11 @@ Here you can find an installation guide and explanations about the specific feat
 
 > Check how to use [To-Do Items](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/To-Do-Items)
 
+> Check how to use [Bug Area](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/Bug-Area)
+
+> Check how to install DiscordPanel [V1.0-1.4](https://youtu.be/Rmhb92uZbJA)
+
+
 ### What is it?
 DiscordPanel is an HTML, PHP, CSS, JS, and more designed discord bot software what works as a panel.
 Currently, you can, restart, stop and start a bot from the panel.
