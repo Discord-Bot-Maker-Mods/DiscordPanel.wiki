@@ -1,4 +1,9 @@
 ### DiscordPanel:
+## How TO UPDATE FROM 1.5 TO 2:
+Sadly this isnt possible. You can copy most of the config file over to the new version but so much has changed it would take too long to type out how to copy details over. But as in version 1.5 all was in the config file it should be easy to copy text from one to the newer one.
+
+
+
 ## HOW TO UPDATE FROM 1.2/1.3/1.4 to 1.5:
 1. Download the files "bot1.php", "bot2.php", "bot3.php", "bot4.php", "index.php", "php/dbconnect.php"
 2. Remove all files from the website (Nothing should be there!)
