@@ -2,6 +2,10 @@ Welcome to the **DiscordPanel** wiki!
 Here you can find an installation guide and explanations about the specific features.
 > Check the [Installation Guide](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/Installation)
 
+> Check how to find [a user ID](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/To-find-a-user-ID)
+
+> Find out how to get a [discord app](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/To-get-a-Discord-App)
+
 > Check how to use [To-Do Items](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/To-Do-Items)
 
 > Check how to use [Bug Area](https://github.com/Discord-Bot-Maker-Mods/DiscordPanel/wiki/Bug-Area)
