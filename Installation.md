@@ -1,10 +1,19 @@
+### Version 2:
+This update changed a lot and fixed all known bugs, and also made it much easier for you to make the website work. Along with a new login system whats helpful for hosts!
+1. Upload all files in "Files" folder to the directory of the website URL you want to use
+2. Navigate to "Template/config.php" and fill out all the details (Help for Discord Oauth2 below too)
+3. Edit files bot1Owners.json, bot2Owners.json, bot3Owners.json, and bot4Owners.json (All in /Templates file) and enter the bot owner login ID (See how to find it below) you can enter as many user IDS into it as you need to. All users who aren't named on the list won't be able to login to that bots panel.
+4. Go to YOURURL/Install and click "Install" if successful you will get a page saying it has been installed successfully
+5. Remove the whole "Install" file and then you are ready to use the website :)
+
+
+
 ### Version 1.5:
 This update changed a lot and fixed many known bugs, and also made it much easier for you to make the website work!
 1. Upload all files in "Files" folder to the directory of the website URL you want to use
 2. Navigate to "Template/config.php" and fill out all the details
 3. Go to YOURURL/Install and click "Install" if successful you will get a page saying it has been installed successfully
 4. Remove the whole "Install" file and then you are ready to use the website :)
-
 
 
 
